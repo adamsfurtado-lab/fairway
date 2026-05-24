@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.next
+.turbo
+next-env.d.ts.timestamp
+.DS_Store
+.env
+.env.local
+.env.*.local
+supabase/.branches
+supabase/.temp
+*.log
+*.tsbuildinfo
